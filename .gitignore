@@ -21,5 +21,3 @@ venv.bak/
 
 # data
 data/
-
-.test.py
